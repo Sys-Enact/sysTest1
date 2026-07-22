@@ -1,0 +1,13 @@
+component AA_DfccFDReavamp
+# Component Isolation Definition
+metamodelVersion 1.6
+# -------------------------------------------------
+public method fdRevamp ()
+{ 
+    jBC: DFCC.FD.REVAMP
+}
+
+public method fdrEDEEM ()
+{ 
+    jBC: DFCC.REDEEM.FASTPATH.FD
+}
